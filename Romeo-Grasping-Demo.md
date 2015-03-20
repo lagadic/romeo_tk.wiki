@@ -33,7 +33,7 @@ We need the QR-Code to compute the position of the hand with respect to the came
 1. Download [this](https://github.com/lagadic/romeo_tk/blob/master/data/QR-Code/qrcode_romeo_left_arm.png) QR-CODE and print it (romeo_left_arm as message). IMPORTANT: Be careful to print it with the right dimension: 4x4cm.
 
 
-GUIDE IN CONSTRUCTION:
+# GUIDE IN CONSTRUCTION:
 
 
 a) QR-CODE:
