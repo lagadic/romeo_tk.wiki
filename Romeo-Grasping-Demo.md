@@ -1,5 +1,5 @@
 The aim of this tutorial is to explain how to reproduce the demo you can see here:
-[![Alt text for your video](https://www.youtube.com/watch?v=kz1Ob0Ks554/2.jpg)](https://www.youtube.com/watch?v=kz1Ob0Ks554)
+[![Romeo Grasping a box]( http://img.youtube.com/vi/kz1Ob0Ks554/0.jpg)](https://www.youtube.com/watch?v=kz1Ob0Ks554)
 
  Romeo is able to 
 
