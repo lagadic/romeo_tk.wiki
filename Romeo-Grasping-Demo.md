@@ -1,12 +1,26 @@
 The aim of this tutorial is to explain how to reproduce the demo you can see here:
 [![Romeo Grasping a box]( http://img.youtube.com/vi/kz1Ob0Ks554/0.jpg)](https://www.youtube.com/watch?v=kz1Ob0Ks554)
 
+# Summary: 
+1. Detect a box using color information and track it controlling the head and the eye
+2. Once the box is on the table Romeo try to localize the position of the box to initialize the model based tracker.
+3. Image-based visual servoing to see the box on the right of the image
+4. Open-loop motion of the arm to get close to the box using the odometry
+5. QR-code automatically detected and computation pose 
+6. Grasping phase:
+ - Image-based visual servoing controlling the head to center the the qr-code and the box
+ - Position-based visual servoing to approach the arm to the box
+ - Grasping box
+7. Image-based visual servoing controlling the head to track the the qr-code (the hand)
+8. Romeo raise the head looking for an human. Once a face is detected a image-based visual servoing start to track the face
+9. Romeo delivers the box to the human
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kz1Ob0Ks554" frameborder="0" allowfullscreen></iframe>>
+Now will we show you step by step how to reproduce the demo.
 
- Romeo is able to 
+# Prerequisite
+* Romeo robot :smile:
+ Software installed on your computer 
 
-For the demo you need:
 
 a) QR-CODE:
 1) To print the Qr-code (at a known precise dimension: we used 4 cm for example).
