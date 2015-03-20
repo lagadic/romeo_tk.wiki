@@ -1,5 +1,5 @@
 The aim of this tutorial is to explain how to reproduce the demo you can see here:
-[![Romeo Grasping a box]( http://img.youtube.com/vi/kz1Ob0Ks554/0.jpg)](https://www.youtube.com/watch?v=kz1Ob0Ks554)
+[![Romeo Grasping a box]( http://img.youtube.com/vi/TgpLfgFSca8/0.jpg)](http://www.youtube.com/watch?v=TgpLfgFSca8)
 
 # Summary: 
 1. Detect a box using color information and track it controlling the head and the eye
@@ -22,10 +22,15 @@ Now will we show you step by step how to reproduce the demo.
 ## 1. Software installation:
 Tested on Ubuntu 14.04.
 We will need:
-* ViSP: Installation from source following [this](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-install-ubuntu.html) tutorial.
-* C++ SDK from Aldebaran: follow instructions [here](http://jokla.me/install-sdk-c-naoqi/).
-* Visp_naoqi: installation guide [here](http://jokla.me/visp_naoqi/)
-* RomeoTk: see instruction to build [here](https://github.com/lagadic/romeo_tk) 
+* **ViSP**: Installation from source following [this](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-install-ubuntu.html) tutorial.
+* **C++ SDK from Aldebaran**: follow instructions [here](http://jokla.me/install-sdk-c-naoqi/).
+* **Visp_naoqi:** installation guide [here](http://jokla.me/visp_naoqi/)
+* **RomeoTk:** see instruction to build [here](https://github.com/lagadic/romeo_tk) 
+
+## 2. QR-Code
+We need the QR-Code to compute the position of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll).
+
+* Download [this](https://github.com/lagadic/romeo_tk/blob/master/data/QR-Code/qrcode_romeo_left_arm.png) QR-CODE and print it (romeo_left_arm as message). IMPORTANT: Be careful to print it with the right dimension: 4x4cm
 
 
 
