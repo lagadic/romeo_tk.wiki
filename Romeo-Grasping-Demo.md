@@ -1,6 +1,9 @@
 The aim of this tutorial is to explain how to reproduce the demo you can see here:
 [![Romeo Grasping a box]( http://img.youtube.com/vi/kz1Ob0Ks554/0.jpg)](https://www.youtube.com/watch?v=kz1Ob0Ks554)
 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/kz1Ob0Ks554" frameborder="0" allowfullscreen></iframe>>
+
  Romeo is able to 
 
 For the demo you need:
