@@ -31,16 +31,15 @@ We will need:
 We need the QR-Code to compute the position of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll).
 
 1. Download [this](https://github.com/lagadic/romeo_tk/blob/master/data/QR-Code/qrcode_romeo_left_arm.png) QR-CODE and print it (romeo_left_arm as message). IMPORTANT: Be careful to print it with the right dimension: 4.5x4.5cm.
-
+2. First of all cut out the QR-Code (leave a margin about 3mm in each border) and glue the clipped QR-Code on a thicker cardstock of the same dimension.
+3. Now we have to make the support for the QR-Code. This is just a suggestion, you can do it in another way, the important thing is that the QR-Code must be well fixed on the hand and has to be well visible from the camera. It is important the QR-Code has a good orientation with respect to the camera, otherwise the detection will be more difficult. We can try to place it such that during the visual servoing it is perpendicular to the camera (in the best case).
+4. Now what we need is the transformation between the last joint WristRoll and the QR-Code
+ 
 
 # GUIDE IN CONSTRUCTION:
 
 
-a) QR-CODE:
-1) To print the Qr-code (at a known precise dimension: we used 4 cm for example).
-2) Place the QR-Code on the hand of Romeo. Here is quite difficult, we did an home-made support with paper and tape :v. See the pictures. It is important were it is place because we need the transformation between the last joint of the wrist to it (considered as the end-effector). See picture in the attachment. Actually you can put it where you want in the hand but for the moment we didn't find a better place. It has to be visible from the camera (no occlusion with the fingers) and such that it is possible to compute the transformation from the last joint of the Hand (WristRoll if I am not wrong).
-3) We used an external camera to estimate this transformation.
-  
+ 
 
 b) BOX:
 1) You need a box that Romeo can grasp.
