@@ -33,9 +33,9 @@ We need the QR-Code to compute the position of the hand with respect to the came
 ![calibration_Lhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Lhand.png)
 
 1. Download and print the QR-Codes. Once printed check if they have the right dimension. 
- * [Left hand QR-Code] : `romeo_left_arm` as message. Print with dimension 4.5x4.5cm.
- * [Right hand QR-Code] : `romeo_right_arm` as message. Print with dimension 4.5x4.5cm.
- * [Reference QR-Code] : `LArm_ref_pose` as message. Print with dimension 3.5x3.5cm.
+ * [Left hand QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/QR-Code/qrcode_romeo_left_arm.png) : `romeo_left_arm` as message. Print with dimension 4.5x4.5cm.
+ * [Right hand QR-Code](https://github.com/lagadic/romeo_tk/blob/master/data/doc/QR-Code/qrcode_romeo_right_arm.svg) : `romeo_right_arm` as message. Print with dimension 4.5x4.5cm.
+ * [Reference QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/QR-Code/LArm_ref_pose.png) : `LArm_ref_pose` as message. Print with dimension 3.5x3.5cm.
 2. First of all cut out the QR-Codes (leave a margin about 3mm in each border) and glue the each clipped QR-Code on a thicker cardstock of the same dimension.
 3. Now we have to make the support for the hand QR-Code. The hand QR-Code must be well fixed on the hand and has to be well visible from the camera. It has to have a good orientation with respect to the camera, otherwise the detection will be difficult. We can try to place it such that during the visual servoing it is perpendicular to the camera (in the best case).
 4. Now what we need is the transformation between the last joint WristRoll and the QR-Code. 
