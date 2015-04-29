@@ -87,7 +87,10 @@ We initialize the tracker of the box, we place manually the arm near the object 
 
 A XML file named `grasping_pose.xml` will be create in the folder '/tmp/your_username'. You have to copy the desired homogeneous matrix in `/romeo_tk/data/objects/namebox/grasping/RArm/grasping_pose.xml` (for the right arm) or `/romeo_tk/data/objects/namebox/grasping/LArm/grasping_pose.xml` (for the left arm).
 
-# Closed-loop position
+Name case left arm: oMh_open_loop_CameraLeftEye
+Name case right arm: oMh_open_loop_CameraRightEye
+
+### Closed-loop position
 ![closeloophandposition](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/close_loop_position.png)
 This transformation matrix describe the position that the hand has to reach at the end of the visual servoing. We have to put manually the arm (also here you can remove the stiffness) near the object such that  the object can be grasped just closing the hand. 
 
@@ -97,3 +100,8 @@ This transformation matrix describe the position that the hand has to reach at t
 `./sdk/bin/graspbox_bh  --learn-grasp-position`
 * If you are using the right arm run the program:
 `./sdk/bin/graspbox_bh  --learn-grasp-position --rarm --Reye`
+
+A XML file named `grasping_pose.xml` will be create in the folder '/tmp/your_username'. You have to copy the desired homogeneous matrix in `/romeo_tk/data/objects/namebox/grasping/RArm/grasping_pose.xml` (for the right arm) or `/romeo_tk/data/objects/namebox/grasping/LArm/grasping_pose.xml` (for the left arm).
+
+Name case left arm: oMh_close_loop_CameraLeftEye
+Name case right arm: oMh_close_loop_CameraRightEye
