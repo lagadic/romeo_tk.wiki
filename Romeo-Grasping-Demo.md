@@ -30,8 +30,11 @@ We will need:
 ## 2. QR-Code
 We need the QR-Code to compute the position of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll). To do this we can use another QR-code as reference.
 
-
+Left arm case:
 ![calibration_Lhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Lhand.png)
+
+Right arm case:
+![calibration_Rhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Rhand.png)
 
 1. Download and print the QR-Codes. Once printed check if they have the right dimension. 
  * [Left hand QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/QR-Code/qrcode_romeo_left_arm.png) : `romeo_left_arm` as message. Print with dimension 4.5x4.5cm.
