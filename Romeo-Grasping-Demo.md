@@ -75,15 +75,19 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 ## Learning desired open and close loop position of the arm
 ### Open loop position
 ![Openpositionhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/open_loop_position.jpg)
-This transformation matrix describe the position that the hand has to reach when it approach the box in open loop. 
-We initialize the tracker of the box, we place the arm near the object. When the qr-code will be detected we can save the position of the Arm w.r.t the position of the object.
-to do it 
-- Go in your build folder:
-`cd /romeo_tk/build-toolchain_romeo` 
-- run the programm:
-`./sdk/bin/graspbox_bh --learn-open-loop-position`
+This transformation matrix describe the position that the hand has to reach when it approach the box in open loop, before to start the visual servoing. 
+We initialize the tracker of the box, we place manually the arm near the object (we can remove the stiffness). When the qr-code will is detected we can save the position of the Arm w.r.t the position of the object.
 
-### Closed-loop position
+* Go in your build folder:
+`cd /romeo_tk/build-toolchain_romeo` 
+* If you are using the left arm run the program:
+`./sdk/bin/graspbox_bh --learn-open-loop-position`
+* If you are using the right arm run the program:
+`./sdk/bin/graspbox_bh --learn-open-loop-position --rarm --Reye`
+
+A XML file named `grasping_pose.xml` will be create in the folder '/tmp/your_username'. You have to copy the desired homogeneous matrix in `/romeo_tk/data/objects/namebox/grasping/RArm/grasping_pose.xml` (for the right arm) or `/romeo_tk/data/objects/namebox/grasping/LArm/grasping_pose.xml` (for the left arm).
+
+# Closed-loop position
 ![closeloophandposition](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/close_loop_position.png)
 We have to put the arm near the object such that just closing the hand the object can be grasped. 
 - Go in your build folder:
