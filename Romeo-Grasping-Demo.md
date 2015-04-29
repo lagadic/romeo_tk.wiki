@@ -71,6 +71,8 @@ What we need is the transformation between the last joint WristRoll and the QR-C
  * 2: CameraLeftEye
  * 3: CameraRightEye 
 
+Go [here](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-calibration.html) to have more info.
+
  
 ## Learning desired open and close loop position of the arm
 ### Open loop position
