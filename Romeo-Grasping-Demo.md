@@ -1,5 +1,5 @@
 The aim of this tutorial is to explain how to reproduce the demo you can see here:
-[![Romeo Grasping a box]( http://img.youtube.com/vi/TgpLfgFSca8/0.jpg)](http://www.youtube.com/watch?v=TgpLfgFSca8)
+[![Romeo Grasping a box]( https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/close_loop_position.png)](http://www.youtube.com/watch?v=TgpLfgFSca8)
 
 # Summary: 
 1. Detect a box using color information and track it controlling the head and the eye
