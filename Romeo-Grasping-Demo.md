@@ -62,7 +62,7 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 * Create a new folder in `romeo_tk/data/objects` with the name of the box and maintain the structure of the folders and files.
 6) You will need to run the demo setting the option --model <path to mbt cao model>. So the program will load your box model and not ours.
 
-## Calibration parameters of the camera:
+## 4. Calibration parameters of the camera:
 ### Calibration Intrinsic parameter:
 * You can calibrate the camera using the application `camera_calibration` in visp_naoqi.
 * Modify the int argument of the function `g.setCamera(2);` to set the camera we want to calibrate. 
@@ -74,7 +74,7 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 Go [here](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-calibration.html) to have more info.
 
  
-## 4. Learning desired open and close loop position of the arm
+## 5. Learning desired open and close loop position of the arm
 ### Open loop position
 ![Openpositionhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/open_loop_position.jpg)
 This transformation matrix describe the position that the hand has to reach when it approach the box in open loop, before to start the visual servoing. 
