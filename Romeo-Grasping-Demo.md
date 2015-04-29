@@ -89,8 +89,11 @@ A XML file named `grasping_pose.xml` will be create in the folder '/tmp/your_use
 
 # Closed-loop position
 ![closeloophandposition](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/close_loop_position.png)
-We have to put the arm near the object such that just closing the hand the object can be grasped. 
-- Go in your build folder:
-cd /romeo_tk/build-toolchain_romeo 
-- run the programm:
-./sdk/bin/grasp_tea_mbt --learn-grasp-position
+This transformation matrix describe the position that the hand has to reach at the end of the visual servoing. We have to put manually the arm (also here you can remove the stiffness) near the object such that  the object can be grasped just closing the hand. 
+
+* Go in your build folder:
+`cd /romeo_tk/build-toolchain_romeo` 
+* If you are using the left arm run the program:
+`./sdk/bin/graspbox_bh  --learn-grasp-position`
+* If you are using the right arm run the program:
+`./sdk/bin/graspbox_bh  --learn-grasp-position --rarm --Reye`
