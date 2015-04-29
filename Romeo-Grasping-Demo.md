@@ -66,23 +66,25 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 ### Calibration Intrinsic parameter:
 * You can calibrate the camera using the application `camera_calibration` in visp_naoqi.
 * Modify the int argument of the function `g.setCamera(2);` to set the camera we want to calibrate. 
- 0: CameraLeft;
- 1: CameraRight;
- 2: CameraLeftEye
- 3: CameraRightEye 
+ * 0: CameraLeft;
+ * 1: CameraRight;
+ * 2: CameraLeftEye
+ * 3: CameraRightEye 
 
  
-
-## Learning desired open loop position of the Arm
-We compute the position of the object w.r.t the camera, we place the arm near the object. When the qr-code will be detected we can save the position of the Arm w.r.t the position of the object.
+## Learning desired open and close loop position of the arm
+### Open loop position
+![Openpositionhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/open_loop_position.jpg)
+This transformation matrix describe the position that the hand has to reach when it approach the box in open loop. 
+We initialize the tracker of the box, we place the arm near the object. When the qr-code will be detected we can save the position of the Arm w.r.t the position of the object.
 to do it 
 - Go in your build folder:
-cd /romeo_tk/build-toolchain_romeo 
+`cd /romeo_tk/build-toolchain_romeo` 
 - run the programm:
-./sdk/bin/grasp_tea_mbt --learn-open-loop-position
+`./sdk/bin/graspbox_bh --learn-open-loop-position`
 
-
-d) Learning desired position of the Hand for grasping
+### Closed-loop position
+![closeloophandposition](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/close_loop_position.png)
 We have to put the arm near the object such that just closing the hand the object can be grasped. 
 - Go in your build folder:
 cd /romeo_tk/build-toolchain_romeo 
