@@ -30,6 +30,7 @@ We will need:
 ## 2. QR-Code
 We need the QR-Code to compute the position of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll). To do this we can use another QR-code as reference.
 
+
 ![calibration_Lhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Lhand.png)
 
 1. Download and print the QR-Codes. Once printed check if they have the right dimension. 
@@ -38,10 +39,11 @@ We need the QR-Code to compute the position of the hand with respect to the came
  * [Reference QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/QR-Code/LArm_ref_pose.png) : `LArm_ref_pose` as message. Print with dimension 3.5x3.5cm.
 2. First of all cut out the QR-Codes (leave a margin about 3mm in each border) and glue the each clipped QR-Code on a thicker cardstock of the same dimension.
 3. Now we have to make the support for the hand QR-Code. The hand QR-Code must be well fixed on the hand and has to be well visible from the camera. It has to have a good orientation with respect to the camera, otherwise the detection will be difficult. We can try to place it such that during the visual servoing it is perpendicular to the camera (in the best case).
-4. Now what we need is the transformation between the last joint WristRoll and the QR-Code.
- * We use an external camera mounted on a tripod looking at the tree QR-Codes (see pictures before, that show the view from this camera when the arm is in zero position)
- *  
- 
+4. Now what we need is the transformation between the last joint WristRoll and the QR-Code. Note that the following procedure is valid for both arms.
+ * We use an external camera mounted on a tripod looking at the tree QR-Codes (see picture before as reference, that shows the view from the external camera
+ * Move the arm in zero position
+ * Print the QR-Code `LArm_ref_pose` and place it in a convenient position as in the picture: we tried to place it near the wrist in order to be able to estimate the transform matrix between the frame WristRoll and `LArm_ref_pose`. In the left arm case we have a positive translation along the y-axis of the `LArm_ref_pose` frame (around 0.055m) and a rotation of 90 degree around the `LArm_ref_pose` x-axis. In the right arm case we have a negative translation along the y-axis of the `LArm_ref_pose` frame (around 0.055m) and a rotation of -90 degree around the `LArm_ref_pose` x-axis.
+ * Now we can run the application called `pose_from_2_qrcode`. This application 
 
 # GUIDE IN CONSTRUCTION:
 
