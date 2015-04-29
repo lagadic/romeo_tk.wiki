@@ -53,29 +53,27 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 * When both and are detected we can click to save the transformation between the WristRoll and the QR-Code on the hand. A file called `transformation.xml` will be created in the working directory. It will contain a new homogeneous matrix called `qrcode_M_e_RArm` or `qrcode_M_e_LArm` depending with which arm you are using.
 * If the result seems coherent we can copy the homogeneous matrix into the `file data/transformation.txt`. If there is already an homogeneous matrix called with the same name, replace it (do a backup before if you prefer). 
 
-# GUIDE IN CONSTRUCTION:
+## 3. Box Model
+* We use the [Model base tracker](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-tracking-mb.html) provide by ViSP to track and compute the position of the box w.r.t the camera.
+* You need a box that Romeo can grasp.
+* Once you have found the box we have to create the model (define points and dimension)
+* To have an example: you can find the files that describe our boxes here: `romeo_tk/data/objects/tabascobox/model`
+* Follow [this guide](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-tracking-mb.html#tracking_model) to create the files that describe your box. 
+* Create a new folder in `romeo_tk/data/objects` with the name of the box and maintain the structure of the folders and files.
+6) You will need to run the demo setting the option --model <path to mbt cao model>. So the program will load your box model and not ours.
 
+## Calibration parameters of the camera:
+### Calibration Intrinsic parameter:
+* You can calibrate the camera using the application `camera_calibration` in visp_naoqi.
+* Modify the int argument of the function `g.setCamera(2);` to set the camera we want to calibrate. 
+ 0: CameraLeft;
+ 1: CameraRight;
+ 2: CameraLeftEye
+ 3: CameraRightEye 
 
  
 
-b) BOX:
-1) You need a box that Romeo can grasp.
-2) We use the Model base tracker to track and compute the position of the box w.r.t the camera. http://www.irisa.frb) BOX:/lagadic/visp/documentation/visp-2.10.0/tutorial-tracking-mb.html
-3) Once you have found the box we have to create the model of it (define points and dimension)
-4) You will find the files to model the box here : romeo_tk/data/milkbox
-5) Reading the tutorial in point 2) and seeing the files at point 4) it should be easy to create the model of your box
-6) You will need to run the demo setting the option --model <path to mbt cao model>. So the program will load your box model and not ours.
-
-c) Calibration  Extrinsic parameters of the camera:
-With the algorithm /visp_naoqi/tools/calibration/camera_calibration_ext we want to estimate the pose of the camera w.r.t. the last joint. 
-Maybe you can use our parameters. It should work. Otherwise ask me and I will explain to you how to do it.
-
-d) Calibration Intrinsic parameter:
-It is the position of the camera w.r.t the last joint. We used an algorithm to estimate this parameters.
-You have to print this chessboard.
-You can start using our parameters, the camera should be similar but after you need to calibrate the camera.
-
-e) Learning desired open loop position of the Arm
+## Learning desired open loop position of the Arm
 We compute the position of the object w.r.t the camera, we place the arm near the object. When the qr-code will be detected we can save the position of the Arm w.r.t the position of the object.
 to do it 
 - Go in your build folder:
