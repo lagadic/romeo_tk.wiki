@@ -74,7 +74,7 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 Go [here](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-calibration.html) to have more info.
 
  
-## Learning desired open and close loop position of the arm
+## 4. Learning desired open and close loop position of the arm
 ### Open loop position
 ![Openpositionhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/open_loop_position.jpg)
 This transformation matrix describe the position that the hand has to reach when it approach the box in open loop, before to start the visual servoing. 
@@ -107,3 +107,9 @@ A XML file named `grasping_pose.xml` will be create in the folder '/tmp/your_use
 
 Name case left arm: oMh_close_loop_CameraLeftEye
 Name case right arm: oMh_close_loop_CameraRightEye
+
+
+## Run the demo
+
+
+Now we are ready to run the whole demo:
