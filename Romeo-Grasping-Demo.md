@@ -1,15 +1,15 @@
-The aim of this tutorial is to explain how to reproduce the demo you can see here:
+The aim of this tutorial is to explain how to reproduce the demo shown in this video:
 [![Romeo Grasping a box]( https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/close_loop_position.png)](http://www.youtube.com/watch?v=TgpLfgFSca8)
 
 # Summary: 
-1. Detect a box using color information and track it controlling the head and the eye
-2. Once the box is on the table Romeo try to localize the position of the box to initialize the model based tracker.
-3. Image-based visual servoing to see the box on the right of the image
+1. Detect a box using color information and track it controlling the head and an eye
+2. Once the box is on the table Romeo try to localize the pose of the box to initialize the model based tracker.
+3. Image-based visual servoing to see the box on the right part of the image
 4. Open-loop motion of the arm to get close to the box using the odometry
-5. QR-code automatically detected and computation pose 
+5. QR-Code automatically detected and computation pose  
 6. Grasping phase:
- - Image-based visual servoing controlling the head to center the the qr-code and the box
- - Position-based visual servoing to approach the arm to the box
+ - Image-based visual servoing controlling the head to center the the QR-Code and the center of the box
+ - Pose-Based visual servoing to approach the arm to the box
  - Grasping box
 7. Image-based visual servoing controlling the head to track the the qr-code (the hand)
 8. Romeo raise the head looking for an human. Once a face is detected a image-based visual servoing start to track the face
@@ -28,7 +28,7 @@ We will need:
 * **RomeoTk:** see instruction to build [here](https://github.com/lagadic/romeo_tk) 
 
 ## 2. QR-Code
-We need the QR-Code to compute the position of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll). To do this we can use another QR-code as reference.
+We need the QR-Code to compute the pose of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll). To do this we can use another QR-code as reference.
 
 Left arm case:
 ![calibration_Lhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Lhand.png)
@@ -54,7 +54,7 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 * If the result seems coherent we can copy the homogeneous matrix into the `file data/transformation.txt`. If there is already an homogeneous matrix called with the same name, replace it (do a backup before if you prefer). 
 
 ## 3. Box Model
-* We use the [Model base tracker](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-tracking-mb.html) provide by ViSP to track and compute the position of the box w.r.t the camera.
+* We use the [Model base tracker](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-tracking-mb.html) provide by ViSP to track and compute the pose of the box w.r.t the camera.
 * You need a box that Romeo can grasp.
 * Once you have found the box we have to create the model (define points and dimension)
 * To have an example: you can find the files that describe our boxes here: `romeo_tk/data/objects/tabascobox/model`
@@ -78,7 +78,7 @@ Go [here](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-ca
 ### Open loop position
 ![Openpositionhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/open_loop_position.jpg)
 This transformation matrix describe the position that the hand has to reach when it approach the box in open loop, before to start the visual servoing. 
-We initialize the tracker of the box, we place manually the arm near the object (we can remove the stiffness). When the qr-code will is detected we can save the position of the Arm w.r.t the position of the object.
+We initialize the tracker of the box, we place manually the arm near the object (we can remove the stiffness). When the qr-code will is detected we can save the pose of the Arm w.r.t the pose of the object.
 
 * Go in your build folder:
 `cd /romeo_tk/build-toolchain_romeo` 
