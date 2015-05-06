@@ -12,7 +12,7 @@ The aim of this tutorial is to explain how to reproduce the demo shown in this v
  - Pose-Based visual servoing to approach the arm to the box
  - Grasping box
 7. Image-based visual servoing controlling the head to track the the qr-code (the hand)
-8. Romeo raise the head looking for an human. Once a face is detected a image-based visual servoing start to track the face
+8. Romeo raises the head looking for an human. Once a face is detected a image-based visual servoing start to track the face
 9. Romeo delivers the box to the human
 
 
