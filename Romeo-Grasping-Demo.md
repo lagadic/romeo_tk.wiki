@@ -56,8 +56,6 @@ Now that we have the support well placed on the hand we can glue the QR-Code. In
 
 Repeat the same process to add the support to the other hand. The QR-Codes must have the same orientation.
 
-
-
 ### Calibration Hand QR-Codes
 What we need is the transformation between the last joint WristRoll and the QR-Code. Note that the following procedure is similar for both arms. We use an external camera mounted on a tripod looking at the two QR-Codes.
 * Move the arm in zero position using Choregraphe
