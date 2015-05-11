@@ -146,7 +146,7 @@ Four windows will appear on the screen:
 
 We have to move the sliders till we are happy with the detection: we should see one white object on the threshold image corresponding to the position of the object to the image. In the ViSP viewer we should see the result of the detection: only one red rectangle containing the object. During this process try move the object, to take into account all the different condition of illumination on it. Moreover make sure that in the background you don't have anything with a similar color.     
  
-Click to see the procedure:
+Click on the image to see the procedure (youtube video):
 [![learning color](http://img.youtube.com/vi/khIY9_jBD9M/0.jpg)](http://www.youtube.com/watch?v=khIY9_jBD9M)
 
 When are you satisfied with the result click on the ViSP viewer with the right click. A text file named `redboxHSV.txt` will be created in you current directory. Now you have to copy this file (keeping the same name) in the folder:
