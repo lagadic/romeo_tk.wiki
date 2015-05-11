@@ -52,7 +52,7 @@ After this you can fix the support on the hand:
 
 ![support2-QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/51c091970aca0af216d48756c9bf82b874f650e7/data/doc/how-to/qrcode_support1.jpg )
 
-Now that we have the support well placed on the hand we can glue the QR-Code. In order to be coherent with our disposition, place it with the same orientation of the figures above.
+Now that we have the support well placed on the hand we can glue the QR-Code. In order to be coherent with our disposition, place it with the same orientation of the the picture above: [right arm](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Lhand.png) and [left arm](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Rhand.png) .
 
 Repeat the same process to add the support to the other hand. The QR-Codes must have the same orientation.
 
