@@ -158,6 +158,15 @@ You can test the result running:
 Romeo will track the box with the head and the left eye (the right one is mirrored), as at the beginning of the video of the demo.
 
 ## Run the demo
-
-
 Now we are ready to run the whole demo:
+
+If we want to grasp a box with the left arm (the LeftEyeCamera will be used):
+
+`./sdk/bin/graspbox_bh --box-name <boxname>`
+
+If we want to use the right arm (the RightEyeCamera will be used):
+
+`./sdk/bin/graspbox_bh --rarm  --box-name <boxname>` 
+
+If you want to skip the color tracking add the option
+`--opt_no_color_tracking`
