@@ -42,7 +42,16 @@ Right arm case:
  * [Reference QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/QR-Code/LArm_ref_pose.png) : `LArm_ref_pose` as message. Print with dimension 3.5x3.5cm.
 2. First of all cut out the QR-Codes (leave a margin about 3mm in each border) and glue the each clipped QR-Code on a thicker cardstock of the same dimension.
 3. Now we have to make the support for the hand QR-Code. The hand QR-Code must be well fixed on the hand and has to be well visible from the camera. It has to have a good orientation with respect to the camera, otherwise the detection will be difficult. We can try to place it such that during the visual servoing it is perpendicular to the camera (in the best case).
+
+This is how we create the support for the QR-Code:
 ![support-QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/2ee1488259fbd3b21189060517cb0d1913d9ac76/data/doc/how-to/Instruction_support_qr_code_Romeo.png)
+
+You need to create a rectangle cutting a cardstock and to bend it (in our case at 5cm from the bottom). After we can create two identical triangles and place them between the two parts of the rectangle in order to fix the angle (you can use tape). 
+After this you can fix the support on the hand:
+![support1-QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/51c091970aca0af216d48756c9bf82b874f650e7/data/doc/how-to/qrcode_support.jpg )
+
+![support2-QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/51c091970aca0af216d48756c9bf82b874f650e7/data/doc/how-to/qrcode_support1.jpg )
+
 
 
 ### Calibration Hand QR-Codes
