@@ -130,7 +130,15 @@ that correspond to:
 
 `namebox Hmin Hmax Smin Smax Vmin Vmax`
 
-Now we can run the application called `tracking_box_color` with the option `--learn-color`. Four windows will appear on the screen:
+Now we can run the application called `tracking_box_color` with the instruction:
+
+`tracking_box_color --learn-color --object_name 1 <namebox>`
+
+For example for the redbox we will run:
+
+`tracking_box_color --learn-color --object_name 1 redbox`
+
+Four windows will appear on the screen:
 1. Visp Viewer
 2. HSV Image
 3. Threshold Image
@@ -141,7 +149,8 @@ We have to move the sliders till we are happy with the detection: we should see 
 Click to see the procedure:
 [![learning color](http://img.youtube.com/vi/khIY9_jBD9M/0.jpg)](http://www.youtube.com/watch?v=khIY9_jBD9M)
 
-
+When are you satisfied with the result click on the ViSP viewer with the right click. A text file named `redboxHSV.txt` will be created in you current directory. Now you have to copy this file (keeping the same name) in the folder:
+'/data/objects/redbox/color'.
 
 ## Run the demo
 
