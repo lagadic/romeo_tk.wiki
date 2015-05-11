@@ -123,12 +123,25 @@ Name case right arm: oMh_close_loop_CameraRightEye
 
 ## 6. Learn color box
 We want to detect a box using the color information. To do that the box has to have an uniform color at least on one face. With this procedure we will find the good range of the HSV values of our color, and same them in a text file. If you check the file '/data/objects/tabascobox/color/tabascoboxHSV.txt' you will find the information about the color:
+
 `tabascobox 0 19 179 255 152 255`
+
 that correspond to:
+
 `namebox Hmin Hmax Smin Smax Vmin Vmax`
 
+Now we can run the application called `tracking_box_color` with the option `--learn-color`. Four windows will appear on the screen:
+1. Visp Viewer
+2. HSV Image
+3. Threshold Image
+4. Sliders with HSV range values
+
+We have to move the sliders till when we are happy with the detection: we should see one white object on the threshold image corresponding to the position of the object to the image. In the ViSP viewer we should see the result of the detection: a red rectangle containing the object.     
+ 
 Click to see the video:
 [![learning color](http://img.youtube.com/vi/khIY9_jBD9M/0.jpg)](http://www.youtube.com/watch?v=khIY9_jBD9M)
+
+
 
 ## Run the demo
 
