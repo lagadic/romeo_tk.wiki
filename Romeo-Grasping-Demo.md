@@ -136,9 +136,9 @@ Now we can run the application called `tracking_box_color` with the option `--le
 3. Threshold Image
 4. Sliders with HSV range values
 
-We have to move the sliders till when we are happy with the detection: we should see one white object on the threshold image corresponding to the position of the object to the image. In the ViSP viewer we should see the result of the detection: a red rectangle containing the object.     
+We have to move the sliders till we are happy with the detection: we should see one white object on the threshold image corresponding to the position of the object to the image. In the ViSP viewer we should see the result of the detection: only one red rectangle containing the object. During this process try move the object, to take into account all the different condition of illumination on it. Moreover make sure that in the background you don't have anything with a similar color.     
  
-Click to see the video:
+Click to see the procedure:
 [![learning color](http://img.youtube.com/vi/khIY9_jBD9M/0.jpg)](http://www.youtube.com/watch?v=khIY9_jBD9M)
 
 
