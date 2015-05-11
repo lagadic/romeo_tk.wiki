@@ -121,6 +121,14 @@ A XML file named `grasping_pose.xml` will be create in the folder '/tmp/your_use
 Name case left arm: oMh_close_loop_CameraLeftEye
 Name case right arm: oMh_close_loop_CameraRightEye
 
+## 6. Learn color box
+We want to detect a box using the color information. To do that the box has to have an uniform color at least on one face. With this procedure we will find the good range of the HSV values of our color, and same them in a text file. If you check the file '/data/objects/tabascobox/color/tabascoboxHSV.txt' you will find the information about the color:
+`tabascobox 0 19 179 255 152 255`
+that correspond to:
+`namebox Hmin Hmax Smin Smax Vmin Vmax`
+
+Click to see the video:
+[![learning color](http://img.youtube.com/vi/khIY9_jBD9M/0.jpg)](https://youtu.be/khIY9_jBD9M)
 
 ## Run the demo
 
