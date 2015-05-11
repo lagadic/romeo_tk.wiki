@@ -152,6 +152,11 @@ Click to see the procedure:
 When are you satisfied with the result click on the ViSP viewer with the right click. A text file named `redboxHSV.txt` will be created in you current directory. Now you have to copy this file (keeping the same name) in the folder:
 '/data/objects/redbox/color'.
 
+You can test the result running:
+`tracking_box_color --object_name 1 redbox`
+
+Romeo will track the box with the head and the left eye (the right one is mirrored), as at the beginning of the video of the demo.
+
 ## Run the demo
 
 
