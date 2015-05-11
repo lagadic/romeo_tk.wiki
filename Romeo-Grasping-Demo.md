@@ -17,7 +17,7 @@ The aim of this tutorial is to explain how to reproduce the demo shown in this v
 
 
 # Guide
-Now will we show you step by step how to reproduce the demo.
+Now will we show to you step by step how to reproduce the demo.
 
 ## 1. Software installation:
 Tested on Ubuntu 14.04.
@@ -28,7 +28,7 @@ We will need:
 * **RomeoTk:** see instruction to build [here](https://github.com/lagadic/romeo_tk) 
 
 ## 2. QR-Code
-We need the QR-Code to compute the pose of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll). To do this we can use another QR-code as reference.
+We need the QR-Code to estimate the pose of the hand with respect to the camera. We need to place the QR-code on the hand and to compute the transformation matrix between it and the last joint frame (WristRoll). To do this we can use another QR-code as reference.
 
 Left arm case:
 ![calibration_Lhand](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/calibration_Lhand.png)
@@ -42,6 +42,8 @@ Right arm case:
  * [Reference QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/QR-Code/LArm_ref_pose.png) : `LArm_ref_pose` as message. Print with dimension 3.5x3.5cm.
 2. First of all cut out the QR-Codes (leave a margin about 3mm in each border) and glue the each clipped QR-Code on a thicker cardstock of the same dimension.
 3. Now we have to make the support for the hand QR-Code. The hand QR-Code must be well fixed on the hand and has to be well visible from the camera. It has to have a good orientation with respect to the camera, otherwise the detection will be difficult. We can try to place it such that during the visual servoing it is perpendicular to the camera (in the best case).
+![support-QR-Code](https://raw.githubusercontent.com/lagadic/romeo_tk/2ee1488259fbd3b21189060517cb0d1913d9ac76/data/doc/how-to/Instruction_support_qr_code_Romeo.png)
+
 
 ### Calibration Hand QR-Codes
 What we need is the transformation between the last joint WristRoll and the QR-Code. Note that the following procedure is similar for both arms. We use an external camera mounted on a tripod looking at the two QR-Codes.
