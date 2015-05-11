@@ -128,7 +128,7 @@ that correspond to:
 `namebox Hmin Hmax Smin Smax Vmin Vmax`
 
 Click to see the video:
-[![learning color](http://img.youtube.com/vi/khIY9_jBD9M/0.jpg)](https://youtu.be/khIY9_jBD9M)
+[![learning color](http://img.youtube.com/vi/khIY9_jBD9M/0.jpg)](http://www.youtube.com/watch?v=khIY9_jBD9M)
 
 ## Run the demo
 
