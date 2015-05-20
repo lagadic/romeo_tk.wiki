@@ -85,6 +85,13 @@ What we need is the transformation between the last joint WristRoll and the QR-C
  * 2: CameraLeftEye
  * 3: CameraRightEye 
 
+* Run the application:
+
+`./sdk/bin/camera_calibration ../tools/calibration/default-circles.cfg` if you are using a symmetrical circle pattern or
+`./sdk/bin/camera_calibration ../tools/calibration/default-chessboard.cfg` if you are using a black and white chessboard.
+
+NB: Check if the parameters in the file .cfg you are using are coherent with your grid. [This](http://www.irisa.fr/lagadic/visp/code/grid2d.pdf) grid is the correct one using the file default-circles.cfg
+
 Go [here](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-calibration.html) to have more info.
 
  
