@@ -7,8 +7,9 @@ The aim of this tutorial is to explain how to reproduce the grasping demo shown 
 
 # Summary
 Description of the demo step by step:
-1. Romeo detects a box using color information and track it controlling the head and an eye.
-2. Once the box is on the table Romeo try to localize the pose of the box to initialize the model based tracker.
+
+1. Romeo detects a box using color information and track it controlling the head and an eye
+2. Once the box is on the table Romeo try to localize the pose of the box to initialize the model based tracker
 3. Image-based visual servoing to see the box on the right part of the image
 4. Open-loop motion of the arm to get close to the box using the odometry
 5. QR-Code automatically detected and computation pose  
