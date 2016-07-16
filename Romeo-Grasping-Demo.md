@@ -1,5 +1,9 @@
-The aim of this tutorial is to explain how to reproduce the demo shown in this video (click to start it):
+The aim of this tutorial is to explain how to reproduce the grasping demo shown the next videos (click to on the picture to watch it):
+
+## Grasping a box
 [![Romeo Grasping a box]( https://raw.githubusercontent.com/lagadic/romeo_tk/master/data/doc/how-to/close_loop_position.png)](http://www.youtube.com/watch?v=TgpLfgFSca8)
+## Grasping a can
+[![Romeo Grasping a can]( http://img.youtube.com/vi/6yB5pQm4s_c/maxresdefault.jpg)](https://www.youtube.com/watch?v=6yB5pQm4s_c)
 
 # Summary
 Description of the demo step by step:
