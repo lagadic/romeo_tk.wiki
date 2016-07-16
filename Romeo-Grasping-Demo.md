@@ -73,11 +73,11 @@ What we need is the transformation between the last joint WristRoll and the QR-C
 * If the result seems coherent we can copy the homogeneous matrix into the `file data/transformation.txt`. If there is already an homogeneous matrix called with the same name, replace it (do a backup before if you prefer). 
 
 ## 3. Box Model
-* We use the [Model base tracker](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-tracking-mb.html) provide by ViSP to track and compute the pose of the box w.r.t the camera.
+* We use the [Model base tracker](https://visp.inria.fr/mbt/) provide by ViSP to track and compute the pose of the box w.r.t the camera.
 * You need a box that Romeo can grasp.
 * Once you have found the box we have to create the model (define points and dimension)
 * To have an example: you can find the files that describe our boxes here: `romeo_tk/data/objects/tabascobox/model`
-* Follow [this guide](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-tracking-mb.html#tracking_model) to create the files that describe your box. 
+* Follow [this guide](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-tracking-mb.html) to create the files that describe your box. 
 * Create a new folder in `romeo_tk/data/objects` with the name of the box and maintain the structure of the folders and files.
 6) You will need to run the demo setting the option --model <path to mbt cao model>. So the program will load your box model and not ours.
 
