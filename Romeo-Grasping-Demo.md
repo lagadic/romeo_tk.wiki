@@ -27,7 +27,7 @@ Now will we show to you step by step how to reproduce the demo.
 ## 1. Software installation:
 Tested on Ubuntu 14.04.
 We will need:
-* **ViSP**: Installation from source following [this](http://www.irisa.fr/lagadic/visp/documentation/visp-2.10.0/tutorial-install-ubuntu.html) tutorial.
+* **ViSP**: Installation from source following [this](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-ubuntu.html) tutorial.
 * **C++ SDK from Aldebaran**: follow instructions [here](http://jokla.me/robotics/install-sdk-c-naoqi/).
 * **Visp_naoqi:** installation guide [here](http://jokla.me/software/visp_naoqi/)
 * **RomeoTk:** see instruction to build [here](https://github.com/lagadic/romeo_tk) 
